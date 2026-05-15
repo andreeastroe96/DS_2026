@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AVL_TREE_IMPLEMENTATION/AVL_TREE_IMPLEMENTATION.vcxproj" Id="7c76c77b-3ca8-4b65-ad1d-7970d119d6d8" />
+</Solution>
