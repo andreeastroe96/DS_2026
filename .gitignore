@@ -1,0 +1,15 @@
+.vs/
+CopilotIndices/
+FileContentIndex/
+
+*.suo
+*.user
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+*.sqlite
+
+ProjectSettings.json
+VSWorkspaceState.json
+DocumentLayout.json
